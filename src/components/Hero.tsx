@@ -12,28 +12,22 @@ interface HeroProps {
 export const Hero: React.FC<HeroProps> = ({ onOpenBooking }) => {
   return (
     <section className={styles.heroSection}>
-      {/* Dynamic ambient backdrops */}
-      <div className={styles.glowSpotlightLeft}></div>
-      <div className={styles.glowSpotlightRight}></div>
-
       <div className={`container ${styles.heroContainer}`}>
         {/* Left: Text & Content */}
         <div className={styles.heroContent}>
           <div className={styles.challengeBadge}>
-            <span className="live-dot"></span>
-            <span className={styles.badgeHighlight}>NEW YEAR RESET</span>
+            <span className={styles.badgeHighlight}>FIT & FLEX</span>
             <span className={styles.badgeDivider}>•</span>
-            <span>30-Day Free Pass Available</span>
+            <span>A better place to train</span>
           </div>
 
           <h1 className={styles.heroTitle}>
-            FORGE YOUR <br />
-            <span className="text-gradient">STRONGEST</span> <br />
-            VERSION.
+            Train for a <br />
+            <span className="text-gradient">stronger</span> life.
           </h1>
 
           <p className={styles.heroDescription}>
-            {GYM_INFO.subheadline} Precision strength zones, high-octane HIIT arenas, championship boxing, and state-of-the-art cold plunge contrast therapy.
+            {GYM_INFO.name} brings thoughtful coaching, quality equipment, and room to move together. Find a routine that fits your life and keep building from there.
           </p>
 
           <div className={styles.heroActions}>
@@ -41,7 +35,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenBooking }) => {
               onClick={() => onOpenBooking("7-Day Free Trial Pass")}
               className="btn btn-primary btn-lg"
             >
-              <span>Claim 7-Day Free Pass</span>
+              <span>Start your free week</span>
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
                 <path d="M5 12h14"></path>
                 <path d="m12 5 7 7-7 7"></path>
@@ -49,7 +43,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenBooking }) => {
             </button>
 
             <a href="#programs" className="btn btn-secondary btn-lg">
-              <span>Explore Programs</span>
+              <span>Find your training</span>
             </a>
           </div>
 
@@ -75,7 +69,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenBooking }) => {
           <div className={styles.imageFrame}>
             <Image
               src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1000&q=85"
-              alt="Athlete training at Fit & Flex Gym"
+              alt="Strength training floor with rows of gym equipment"
               width={650}
               height={750}
               priority
@@ -85,37 +79,10 @@ export const Hero: React.FC<HeroProps> = ({ onOpenBooking }) => {
             {/* Overlay Gradient */}
             <div className={styles.imageGradientOverlay}></div>
 
-            {/* Floating Metric 1: Calorie Burn Badge */}
-            <div className={`${styles.floatingCard} ${styles.floatTopRight}`}>
-              <div className={styles.floatIcon} style={{ background: "rgba(255, 73, 37, 0.15)", color: "var(--accent-flame)" }}>
-                🔥
-              </div>
-              <div>
-                <div className={styles.floatLabel}>Caloric Burn</div>
-                <div className={styles.floatValue}>780 kcal / 45m</div>
-              </div>
-            </div>
-
-            {/* Floating Metric 2: Live Heart Rate */}
-            <div className={`${styles.floatingCard} ${styles.floatBottomLeft}`}>
-              <div className={styles.floatIcon} style={{ background: "rgba(0, 240, 255, 0.15)", color: "var(--accent-cyan)" }}>
-                ⚡
-              </div>
-              <div>
-                <div className={styles.floatLabel}>Peak Heart Rate</div>
-                <div className={styles.floatValue}>168 BPM (Zone 4)</div>
-              </div>
-            </div>
-
-            {/* Floating Metric 3: Weekly Goal Met */}
-            <div className={`${styles.floatingCard} ${styles.floatBottomRight}`}>
-              <div className={styles.floatIcon} style={{ background: "rgba(204, 255, 0, 0.15)", color: "var(--accent-neon)" }}>
-                ✓
-              </div>
-              <div>
-                <div className={styles.floatLabel}>Workout Goal</div>
-                <div className={styles.floatValue}>Streak: 18 Days</div>
-              </div>
+            <div className={styles.imageCaption}>
+              <span>Strength</span>
+              <span>Conditioning</span>
+              <span>Recovery</span>
             </div>
           </div>
         </div>
